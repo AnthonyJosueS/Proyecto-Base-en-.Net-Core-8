@@ -1,0 +1,4 @@
+# Carpetas que genera .NET al compilar
+bin/
+obj/
+.vs/
